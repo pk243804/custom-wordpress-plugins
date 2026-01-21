@@ -1,0 +1,75 @@
+
+/* Wrapper for better spacing */
+.custom-form-wrapper {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Form fields */
+.custom-form-wrapper input[type="text"],
+.custom-form-wrapper input[type="email"],
+.custom-form-wrapper textarea {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+/* Textarea */
+.custom-form-wrapper textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Focus effect */
+.custom-form-wrapper input:focus,
+.custom-form-wrapper textarea:focus {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 2px rgba(34, 113, 177, 0.15);
+    outline: none;
+}
+
+/* Button */
+.custom-form-wrapper button {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    background: #534e4a;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Button hover */
+.custom-form-wrapper button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(34, 113, 177, 0.3);
+}
+
+/* Success message */
+.custom-form-wrapper .success-message {
+    background: #e7f7ed;
+    color: #1e7e34;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Mobile optimization */
+@media (max-width: 600px) {
+    .custom-form-wrapper {
+        padding: 20px;
+    }
+}
